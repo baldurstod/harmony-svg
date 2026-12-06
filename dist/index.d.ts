@@ -104,6 +104,8 @@ export declare const controlPointDuplicateSVG: string;
 
 export declare const cropPortraitSVG: string;
 
+export declare const cropSVG: string;
+
 export declare const cycleSVG: string;
 
 export declare const dangerousSVG: string;
